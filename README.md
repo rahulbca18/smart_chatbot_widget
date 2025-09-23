@@ -1,21 +1,23 @@
-Smart Chatbot Widget – User Guide
+# Smart Chatbot Widget – User Guide
 
-This guide will help you install and configure the Smart Chatbot Widget in any web application.
+This guide will help you install and configure the **Smart Chatbot Widget** in any web application.  
 
-1. Install the Widget Package
+---
+
+## 1. Install the Widget Package
 
 Download and install the widget package:
 
+```bash
 npm install https://github.com/rahulbca18/smart_chatbot_widget/blob/main/smart-chatbot-widget-1.2.0.tgz
+Or, if you are using Yarn:
 
-
-Or, if you are using yarn:
-
-yarn add https://github.com/rahulbca18/smart_chatbot_widget/blob/main/smart-chatbot-widget-1.2.0.tgz
+```bash 
+yarn add https://github.com/rahulbca18/smart_chatbot_widget/blob/main/smart-chatbot-widge
 
 2. Configure the Chatbot
 
-Create a configuration object in your project:
+Add a configuration object in your project:
 
 const config: ChatbotConfig = {
   apiUrl: 'https://your-api-endpoint.com',   // Endpoint will be provided
@@ -34,9 +36,7 @@ Place the widget in your HTML/React code:
 
 <ChatbotWidget config={config} />
 
-Example Usage
-
-Here’s a minimal React example:
+Example Usage (React)
 
 import React from 'react';
 import { ChatbotWidget } from 'smart-chatbot-widget';
@@ -69,4 +69,4 @@ You will receive the API endpoint, username, and password from the chatbot admin
 
 All other fields (theme, position, colors, title) are customizable.
 
-Works with both React and simple HTML/JS builds.
+Works with both React and plain HTML/JS pages.
